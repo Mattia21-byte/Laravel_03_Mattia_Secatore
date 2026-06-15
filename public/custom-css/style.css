@@ -1,0 +1,47 @@
+
+body{
+    margin: 0px;
+    padding: 30px;
+    font-family: Arial,sans-serif;
+    background-color: beige;
+    color: black;
+
+}
+
+h1{
+    text-align: center;
+    color: darkgreen;
+    font-size: 50px;
+    
+}
+
+h2{
+    text-align: center;
+    color: darkgreen;
+    font-size: 30px;
+    
+}
+
+img{
+    width: 300px;
+    border-radius: 15px;
+}
+
+a{
+    color: white;
+    background-color: darkgreen;
+    display: inline-block;
+    text-decoration: none;
+    border-radius: 20px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+p{
+    color: black;
+}
+
+.category{
+    font-weight: bold;
+    color: darkgreen;
+}
